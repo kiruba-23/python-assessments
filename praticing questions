@@ -1,0 +1,64 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNg8gqlU/vjZ3oxVyFsOPDR",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/kiruba-23/python-assessments/blob/main/praticing%20questions\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ZMEH3HUyQnke",
+        "outputId": "8f1a84a5-9c05-46b2-b567-910e2506692c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your number: 67\n",
+            "Enter a number: 89\n",
+            "156 -22 5963 0.7528089887640449 67 0 3316327714877346181774068495600728756130379310495495456911338667074635417451404105355832779690716411921958590718594566346743301174259029435702437400468401246539747\n"
+          ]
+        }
+      ],
+      "source": [
+        "a=int(input(\"Enter your number: \"))\n",
+        "b= int(input(\"Enter a number: \"))\n",
+        "c=a+b\n",
+        "d=a-b\n",
+        "e=a*b\n",
+        "f=a/b\n",
+        "g=a%b\n",
+        "h=a//b\n",
+        "i=a**b\n",
+        "print(c,d,e,f,g,h,i)"
+      ]
+    }
+  ]
+}
